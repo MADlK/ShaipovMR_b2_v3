@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CalcCostHouse"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        <ImageView
+            android:id="@+id/backimg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/arrow"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="на главное меню"
+            android:textColor="@color/blue"
+            android:textStyle="bold"
+            android:layout_marginLeft="-35dp"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:gravity="center"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Расчет площади"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:textSize="40dp"
+            android:textColor="@color/pink"
+            android:textStyle="bold"
+
+            />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="550dp"
+        android:background="@color/lightblue"
+        android:orientation="vertical"
+
+        >
+
+        <TextView
+            android:id="@+id/metres"
+            android:gravity="center"
+            android:layout_width="160dp"
+            android:layout_marginTop="140dp"
+            android:layout_height="35dp"
+            android:background="@drawable/edit"
+            android:layout_gravity="center_horizontal"
+            android:text="количество метров"
+
+            />
+
+        <TextView
+            android:gravity="center"
+            android:layout_width="160dp"
+            android:layout_marginTop="150dp"
+            android:layout_height="55dp"
+            android:background="@drawable/edit"
+            android:layout_gravity="center_horizontal"
+            android:text="Результат"
+
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/gomain"
+            android:layout_width="350dp"
+            android:layout_height="60dp"
+            android:text="РЕГИСТРАЦИЯ"
+            android:textStyle="bold"
+            android:textSize="20dp"
+            android:textColor="@color/white"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="50dp"
+            android:background="@drawable/regbtn"
+
+            />
+
+
+
+    </LinearLayout>
+
+
+
+</LinearLayout>
